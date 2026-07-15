@@ -1,22 +1,44 @@
-# PDDIKTI MCP Server
+# PDDIKTI MCP Server 🇮🇩
 
-MCP server untuk mengakses data pendidikan tinggi Indonesia (PDDIKTI).
-Cari perguruan tinggi, dosen, program studi, dan mahasiswa.
+MCP server untuk mengakses **data pendidikan tinggi Indonesia (PDDIKTI)**.
+Cari perguruan tinggi, dosen, program studi, dan mahasiswa — langsung dari AI assistant Anda!
 
-## Fitur
-- 🔍 Cari perguruan tinggi
-- 👨‍🏫 Cari dosen berdasarkan nama/NIDN
-- 📚 Cari program studi
-- 🎓 Cari mahasiswa
-- 🏛️ Detail perguruan tinggi
+## ✨ Fitur
 
-## Instalasi
+| Tool | Deskripsi | Parameter |
+|------|-----------|-----------|
+| 🔍 `pddikti_search_pt` | Cari perguruan tinggi di Indonesia | `query` (nama PT) |
+| 👨‍🏫 `pddikti_search_dosen` | Cari dosen berdasarkan nama/NIDN | `query`, `limit` |
+| 📚 `pddikti_search_prodi` | Cari program studi | `query` |
+| 🎓 `pddikti_search_mahasiswa` | Cari data mahasiswa | `query`, `limit` |
+| 🏛️ `pddikti_detail_pt` | Detail lengkap perguruan tinggi | `kode_pt` |
+
+### Contoh Penggunaan
+
+**Cari dosen:**
+```
+pddikti_search_dosen(query="fuad al fajri")
+```
+
+**Cari universitas:**
+```
+pddikti_search_pt(query="universitas negeri malang")
+```
+
+**Detail PT:**
+```
+pddikti_detail_pt(kode_pt="001001")
+```
+
+## 🔧 Instalasi
 
 ```bash
 pip install pddikti-mcp-server
 ```
 
-## Konfigurasi MCP (Claude Desktop / Hermes)
+## ⚙️ Konfigurasi MCP
+
+Tambahkan ke config MCP client Anda (Claude Desktop, Hermes, dll):
 
 ```json
 {
@@ -29,18 +51,22 @@ pip install pddikti-mcp-server
 }
 ```
 
-## Tools
+## 🏗️ Arsitektur
 
-| Tool | Deskripsi |
-|------|-----------|
-| `pddikti_search_pt` | Cari perguruan tinggi |
-| `pddikti_search_dosen` | Cari dosen |
-| `pddikti_search_prodi` | Cari prodi |
-| `pddikti_search_mahasiswa` | Cari mahasiswa |
-| `pddikti_detail_pt` | Detail PT |
+Server ini menggunakan **FastMCP** dan **httpx** async untuk mengakses API PDDIKTI publik:
+- **Sumber data:** [api-pddikti.vercel.app](https://api-pddikti.vercel.app/api) — oleh [ridwaanhall](https://github.com/ridwaanhall/api-pddikti)
+- **Runtime:** Python ≥3.10
+- **Dependencies:** fastmcp, httpx
 
-## API Sumber
-https://api-pddikti.vercel.app/api — by ridwaanhall
+## 📋 Pengembangan
 
-## Lisensi
-MIT
+```bash
+git clone https://github.com/lightnet19/pddikti-mcp-server.git
+cd pddikti-mcp-server
+pip install -e .
+python3 -m pddikti_mcp_server
+```
+
+## 📄 Lisensi
+
+MIT © 2026 Fuad Al Fajri
