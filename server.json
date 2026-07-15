@@ -1,0 +1,22 @@
+{
+  "id": "pddikti-mcp-server",
+  "name": "PDDIKTI MCP Server",
+  "description": "MCP server untuk mengakses data pendidikan tinggi Indonesia (PDDIKTI). Cari perguruan tinggi, dosen, prodi, dan mahasiswa.",
+  "tags": ["indonesia", "education", "pddikti", "higher-education", "dosen", "mahasiswa"],
+  "publisher": "fuadalfajri",
+  "homepage": "https://github.com/fuadalfajri/pddikti-mcp-server",
+  "package": {
+    "type": "pypi",
+    "name": "pddikti-mcp-server",
+    "version": "0.1.0",
+    "command": "python3",
+    "args": ["-m", "pddikti_mcp_server"]
+  },
+  "tools": [
+    {"name": "pddikti_search_pt", "description": "Cari perguruan tinggi berdasarkan nama"},
+    {"name": "pddikti_search_dosen", "description": "Cari dosen berdasarkan nama/NIDN"},
+    {"name": "pddikti_search_prodi", "description": "Cari program studi"},
+    {"name": "pddikti_search_mahasiswa", "description": "Cari mahasiswa"},
+    {"name": "pddikti_detail_pt", "description": "Detail perguruan tinggi"}
+  ]
+}
