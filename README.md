@@ -2,7 +2,7 @@
 
 > mcp-name: io.github.lightnet19/pddikti-mcp-server
 
-[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.lightnet19%2Fpddikti-mcp-server-blue)](https://registry.modelcontextprotocol.io/io.github.lightnet19/pddikti-mcp-server)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.lightnet19%2Fpddikti-mcp-server-blue)](https://registry.modelcontextprotocol.io/v0/servers/io.github.lightnet19%2Fpddikti-mcp-server/versions)
 [![PyPI version](https://img.shields.io/pypi/v/pddikti-mcp-server.svg)](https://pypi.org/project/pddikti-mcp-server/)
 
 
