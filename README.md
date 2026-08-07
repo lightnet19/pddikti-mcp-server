@@ -1,5 +1,8 @@
 # PDDIKTI MCP Server 🇮🇩
 
+> mcp-name: io.github.lightnet19/pddikti-mcp-server
+
+
 MCP server untuk mengakses **data pendidikan tinggi Indonesia (PDDIKTI)**.
 Cari perguruan tinggi, dosen, program studi, dan mahasiswa — langsung dari AI assistant Anda!
 
